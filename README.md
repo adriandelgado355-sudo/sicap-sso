@@ -31,5 +31,5 @@ Los datos se manejan temporalmente en memoria y se aplican validaciones de entra
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/TU_USUARIO/sicap-sso.git
+git clone https://github.com/adriandelgado355-sudo/sicap-sso.git
 cd sicap-sso
